@@ -1,0 +1,30 @@
+name: video_edit_ai
+description: CapCut-like Flutter starter with auto-subtitles + AI assistant
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  file_picker: ^5.2.6
+  video_player: ^2.5.1
+  chewie: ^1.5.0
+  ffmpeg_kit_flutter_min_gpl: ^4.5.1
+  http: ^0.13.6
+  path_provider: ^2.0.13
+  permission_handler: ^10.4.0
+  provider: ^6.0.5
+  firebase_core: ^2.14.0
+  firebase_auth: ^4.6.2
+  google_sign_in: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
